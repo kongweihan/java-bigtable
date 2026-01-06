@@ -270,15 +270,15 @@ public class BuiltinMetricsConstants {
         ImmutableSet.<AttributeKey>builder()
             .add(BIGTABLE_PROJECT_ID_KEY, INSTANCE_ID_KEY, APP_PROFILE_KEY, CLIENT_NAME_KEY)
             .build());
-    defineView(
-        views,
-        OUTSTANDING_RPCS_PER_CHANNEL_NAME,
-        AGGREGATION_OUTSTANDING_RPCS_HISTOGRAM,
-        InstrumentType.HISTOGRAM,
-        "1",
-        ImmutableSet.<AttributeKey>builder()
-            .add(BIGTABLE_PROJECT_ID_KEY, INSTANCE_ID_KEY, APP_PROFILE_KEY, CLIENT_NAME_KEY)
-            .build());
+//    defineView(
+//        views,
+//        OUTSTANDING_RPCS_PER_CHANNEL_NAME,
+//        AGGREGATION_OUTSTANDING_RPCS_HISTOGRAM,
+//        InstrumentType.HISTOGRAM,
+//        "1",
+//        ImmutableSet.<AttributeKey>builder()
+//            .add(BIGTABLE_PROJECT_ID_KEY, INSTANCE_ID_KEY, APP_PROFILE_KEY, CLIENT_NAME_KEY)
+//            .build());
     defineView(
         views,
         BATCH_WRITE_FLOW_CONTROL_TARGET_QPS_NAME,
