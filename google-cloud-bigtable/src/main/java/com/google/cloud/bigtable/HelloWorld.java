@@ -1,4 +1,3 @@
-package com.google.cloud.bigtable;
 /*
  * Copyright 2019 Google Inc.
  *
@@ -14,6 +13,7 @@ package com.google.cloud.bigtable;
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+package com.google.cloud.bigtable;
 
 // [START bigtable_hw_imports]
 
